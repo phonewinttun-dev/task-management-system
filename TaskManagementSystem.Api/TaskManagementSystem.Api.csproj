@@ -8,6 +8,13 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <PackageReference Include="Scalar.AspNetCore" Version="3.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TaskManagementSystem.Domain\TaskManagementSystem.Domain.csproj" />
+    <ProjectReference Include="..\TaskManagementSystem.Database\TaskManagementSystem.Database.csproj" />
+    <ProjectReference Include="..\TaskManagementSystem.Shared\TaskManagementSystem.Shared.csproj" />
   </ItemGroup>
 
 </Project>
