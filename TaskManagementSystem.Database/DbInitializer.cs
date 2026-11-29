@@ -18,34 +18,52 @@ public static class DbInitializer
             return;
         }
 
-        var aliceId = Guid.Parse("11111111-1111-1111-1111-111111111111");
-        var bobId = Guid.Parse("22222222-2222-2222-2222-222222222222");
-        var charlieId = Guid.Parse("33333333-3333-3333-3333-333333333333");
+        var koLynnId = Guid.Parse("11111111-1111-1111-1111-111111111111");
+        var koTheinId = Guid.Parse("22222222-2222-2222-2222-222222222222");
+        var maHninId = Guid.Parse("33333333-3333-3333-3333-333333333333");
+        var koPhoneId = Guid.Parse("44444444-4444-4444-4444-444444444444");
+        var maChanId = Guid.Parse("55555555-5555-5555-5555-555555555555");
 
         var users = new List<TblUser>
         {
             new()
             {
-                Id = aliceId,
-                Name = "Alice",
-                Email = "alice@example.com",
-                DeviceToken = "sample-fcm-token-alice",
+                Id = koLynnId,
+                Name = "Ko Lynn",
+                Email = "kolynn@example.com",
+                DeviceToken = "sample-fcm-token-ko-lynn",
                 CreatedAt = DateTime.UtcNow
             },
             new()
             {
-                Id = bobId,
-                Name = "Bob",
-                Email = "bob@example.com",
-                DeviceToken = "sample-fcm-token-bob",
+                Id = koTheinId,
+                Name = "Ko Thein",
+                Email = "kothein@example.com",
+                DeviceToken = "sample-fcm-token-ko-thein",
                 CreatedAt = DateTime.UtcNow
             },
             new()
             {
-                Id = charlieId,
-                Name = "Charlie",
-                Email = "charlie@example.com",
-                DeviceToken = "sample-fcm-token-charlie",
+                Id = maHninId,
+                Name = "Ma Hnin",
+                Email = "mahnin@example.com",
+                DeviceToken = "sample-fcm-token-ma-hnin",
+                CreatedAt = DateTime.UtcNow
+            },
+            new()
+            {
+                Id = koPhoneId,
+                Name = "Ko Phone",
+                Email = "kophone@example.com",
+                DeviceToken = "sample-fcm-token-ko-phone",
+                CreatedAt = DateTime.UtcNow
+            },
+            new()
+            {
+                Id = maChanId,
+                Name = "Ma Chan",
+                Email = "machan@example.com",
+                DeviceToken = "sample-fcm-token-ma-chan",
                 CreatedAt = DateTime.UtcNow
             }
         };
@@ -58,8 +76,8 @@ public static class DbInitializer
                 Id = sampleTaskId,
                 Title = "Setup Firebase Cloud Messaging",
                 Description = "Verify FCM push notification delivery for assigned tasks.",
-                CreatedBy = aliceId,
-                AssignedTo = bobId,
+                CreatedBy = koLynnId,
+                AssignedTo = koTheinId,
                 Status = "Assigned",
                 CreatedAt = DateTime.UtcNow
             }
@@ -70,10 +88,10 @@ public static class DbInitializer
             new()
             {
                 Id = Guid.Parse("bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb"),
-                UserId = bobId,
+                UserId = koTheinId,
                 TaskId = sampleTaskId,
                 Title = "New Task Assigned",
-                Body = "Alice assigned you a task: Setup Firebase Cloud Messaging",
+                Body = "Ko Lynn assigned you a task: Setup Firebase Cloud Messaging",
                 IsSent = false,
                 CreatedAt = DateTime.UtcNow
             }

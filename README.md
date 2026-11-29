@@ -112,13 +112,15 @@ Once running in `Development` mode:
 
 ## Seeded Sample Users
 
-`DbInitializer` seeds three users with fixed `Guid` IDs for quick testing:
+`DbInitializer` seeds five users with fixed `Guid` IDs for quick testing:
 
 | Name | ID | Email | Default DeviceToken |
 | :--- | :--- | :--- | :--- |
-| Alice | `11111111-1111-1111-1111-111111111111` | `alice@example.com` | `sample-fcm-token-alice` |
-| Bob | `22222222-2222-2222-2222-222222222222` | `bob@example.com` | `sample-fcm-token-bob` |
-| Charlie | `33333333-3333-3333-3333-333333333333` | `charlie@example.com` | `sample-fcm-token-charlie` |
+| Ko Lynn | `11111111-1111-1111-1111-111111111111` | `kolynn@example.com` | `sample-fcm-token-ko-lynn` |
+| Ko Thein | `22222222-2222-2222-2222-222222222222` | `kothein@example.com` | `sample-fcm-token-ko-thein` |
+| Ma Hnin | `33333333-3333-3333-3333-333333333333` | `mahnin@example.com` | `sample-fcm-token-ma-hnin` |
+| Ko Phone | `44444444-4444-4444-4444-444444444444` | `kophone@example.com` | `sample-fcm-token-ko-phone` |
+| Ma Chan | `55555555-5555-5555-5555-555555555555` | `machan@example.com` | `sample-fcm-token-ma-chan` |
 
 ## API Endpoints
 
@@ -149,11 +151,11 @@ Example request for `POST /api/task`:
 ## Testing a Live Push Notification
 
 1. Start the API and open `/scalar/v1`.
-2. Update Bob's device token with a real FCM client token using `PATCH /api/user/22222222-2222-2222-2222-222222222222/device-token`:
+2. Update Ko Thein's device token with a real FCM client token using `PATCH /api/user/22222222-2222-2222-2222-222222222222/device-token`:
    ```json
    {
      "deviceToken": "<your-real-fcm-registration-token>"
    }
    ```
-3. Call `POST /api/task` with `createdBy` set to Alice's ID and `assignedTo` set to Bob's ID.
+3. Call `POST /api/task` with `createdBy` set to Ko Lynn's ID and `assignedTo` set to Ko Thein's ID.
 4. Confirm the push notification arrives on the target device and `GET /api/notification` shows `isSent: true`.
